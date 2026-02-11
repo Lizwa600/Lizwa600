@@ -1,6 +1,6 @@
 <h2 align="center">Hi, I'm Alizwa Nkofunga </h2>
 <p align="center">
-  <em>Software Engineering Student | Exploring Software Testing</em>
+  <em>Software Engineering graduate | Exploring Software Testing</em>
 </p>
 
 ---
